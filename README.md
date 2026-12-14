@@ -5,6 +5,12 @@ Pick only the addons you want in your mod manager. Every addon changes the real 
 
 **[Download the latest release](../../releases/latest)** (`BESTA FERA SCRIPT v9.6.zip`).
 
+## Demo
+
+[![BESTA FERA SCRIPT in game](https://img.youtube.com/vi/5C5pkSDDYWU/hqdefault.jpg)](https://www.youtube.com/live/5C5pkSDDYWU)
+
+Gameplay with the mods running, on the NegativoPai YouTube channel: [Testando um RE3](https://www.youtube.com/live/5C5pkSDDYWU).
+
 > Built and tested on the **Game Pass / Microsoft Store** version (ray tracing build). The scripts do not replace any game file, so they should also work on Steam with REFramework, but that was not tested yet.
 
 ## Requirements
@@ -76,6 +82,10 @@ Pacote modular de scripts Lua para REFramework no **Resident Evil 3 Remake**, fe
 Você escolhe só os addons que quiser no seu gerenciador de mods. Todos mexem no estado real do jogo, usando as funções do próprio jogo, e não só nos números que aparecem na tela.
 
 **[Baixar a última versão](../../releases/latest)** (`BESTA FERA SCRIPT v9.6.zip`).
+
+### Demonstração
+
+Gameplay com os mods rodando, no canal do NegativoPai no YouTube: [Testando um RE3](https://www.youtube.com/live/5C5pkSDDYWU) (a imagem lá em cima também abre o vídeo).
 
 > Feito e testado na versão **Game Pass / Microsoft Store** (build com ray tracing). Os scripts não substituem nenhum arquivo do jogo, então devem funcionar também na Steam com o REFramework, mas essa versão ainda não foi testada.
 
