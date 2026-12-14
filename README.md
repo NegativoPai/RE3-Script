@@ -72,12 +72,76 @@ Every panel remembers its options between sessions (`reframework/data/bf_cfg_*.j
 
 ## Português (BR)
 
-Pacote de scripts Lua para REFramework no **Resident Evil 3 Remake**, feito por **NegativoPai**. Funciona com o **Fluffy Mod Manager** e com o **BestaFera ModMenu** (o gerenciador próprio do NegativoPai, em breve): você ativa a base e escolhe só os addons que quiser. Todos mexem no estado real do jogo, não só no que aparece na tela.
+Pacote modular de scripts Lua para REFramework no **Resident Evil 3 Remake**, feito por **NegativoPai**.
+Você escolhe só os addons que quiser no seu gerenciador de mods. Todos mexem no estado real do jogo, usando as funções do próprio jogo, e não só nos números que aparecem na tela.
 
-**Instalação:**
-1. Instale o REFramework.
-2. Adicione o zip da [última versão](../../releases/latest) no Fluffy (arrastando) ou no BestaFera ModMenu (*Importar .zip*).
-3. Ative a base e escolha os addons.
-4. No jogo, aperte **Insert** para abrir os painéis e **F8** para pausar os módulos de inimigo.
+**[Baixar a última versão](../../releases/latest)** (`BESTA FERA SCRIPT v9.6.zip`).
 
-No Game Pass, a pasta do jogo no gerenciador é a `Content`. Testado na versão Game Pass / Microsoft Store.
+> Feito e testado na versão **Game Pass / Microsoft Store** (build com ray tracing). Os scripts não substituem nenhum arquivo do jogo, então devem funcionar também na Steam com o REFramework, mas essa versão ainda não foi testada.
+
+### Requisitos
+
+- [REFramework](https://github.com/praydog/REFramework) para o RE3
+- Um gerenciador de mods. O pacote funciona com os dois:
+  - [Fluffy Mod Manager](https://www.fluffyquack.com/)
+  - **BestaFera ModMenu**, o gerenciador próprio do NegativoPai (em breve), que lê o mesmo formato e ainda faz backup e perfis
+
+### Instalação
+
+1. Instale o REFramework do RE3 na pasta do jogo.
+2. Adicione o `BESTA FERA SCRIPT v9.6.zip` no seu gerenciador:
+   - **Fluffy:** arraste o zip, ative o **BESTA FERA SCRIPT** (a base), clique no **+** e marque os addons que quiser.
+   - **BestaFera ModMenu:** *Importar .zip* e marque a base e os addons que quiser.
+3. No jogo, aperte **Insert** para abrir os painéis.
+
+No Game Pass, a pasta do jogo no gerenciador é a `Content` (ex.: `XboxGames\RESIDENT EVIL 3\Content`).
+
+### Addons
+
+| Addon | O que faz | Estado |
+|---|---|---|
+| Base | painel geral, **F8** pausa os módulos de inimigo, medidor de desempenho ao vivo | testado |
+| Hitkill | inimigo morre com 1 hit; opções de só na cabeça e de poupar o Nemesis | testado |
+| Invencibilidade | invencível de verdade; tira o parasita e o veneno | testado |
+| Pente Infinito | a arma na mão nunca esvazia; pode travar numa arma só | testado |
+| Teleporte | 3 posições salvas, que continuam salvas entre sessões | testado |
+| Deformador | muda o tamanho dos inimigos; poupa todas as formas do Nemesis | testado |
+| Nemesis Manso | o Nemesis perseguidor para de atacar e de te mirar | testado |
+| Pontos da Loja | pontos para a loja de extras do jogo (não mexe em DLC paga) | testado |
+| Caçador de Charlies | bonecos Mr. Charlie gigantes, lista, teleporte e contador na tela | testado |
+| Velocidade | personagem até 12x mais rápido | testado |
+| Cronômetro e Rank | tempo de rank na tela; congelar é experimental | testado |
+| Inspetor de Inimigos | lista os inimigos e resgata quem caiu embaixo do mapa | testado |
+| Destravar Luta e Eventos | flags de spawn, de fim de luta e de gatilhos travados | parcial |
+| Tamanho do Jogador | Jill ou Carlos de 0.2x a 5x | sem teste |
+| Saves Livres | save não conta no rank | sem teste |
+| Raio-X de Itens | itens que ainda estão no chão, com nome e distância | sem teste |
+| Contador de Abates | abates da sessão, da partida e no geral | sem teste |
+| Inimigo Aleatório | de tempos em tempos um inimigo vira gigante ou mini | sem teste |
+| Baú Secreto | abrir o baú não conta para o desafio | sem teste |
+| Voo e Noclip | F6 voa, F7 atravessa parede | sem teste |
+| Soco do Carlos | o soco do Carlos mata | sem teste |
+| Modo Caos | os inimigos brigam entre si | sem teste |
+
+Cada painel lembra as próprias opções entre uma sessão e outra (`reframework/data/bf_cfg_*.json`).
+
+### Atalhos
+
+- **Insert:** menu do REFramework, com todos os painéis "BF | ...".
+- **F8:** pausa os módulos de inimigo (use em luta de chefe).
+- **F6 / F7:** voo e atravessar parede.
+
+### Problemas conhecidos
+
+- O Nemesis Manso não afeta as formas de chefe do Nemesis.
+- Pular etapas da história com Teleporte ou noclip pode deixar uma flag da história desligada. Caso conhecido: na delegacia com o Carlos, entrar na sala de armas atravessando a parede faz o temporizador da C4 não funcionar. Faça essas partes na ordem, ou use a ferramenta Destravar Evento.
+- Faça backup do seu save antes de usar as ferramentas de reparo.
+
+### Créditos
+
+- **praydog**, pelo REFramework, e **FluffyQuack**, pelo Fluffy Mod Manager.
+- Todo o código deste pacote foi escrito do zero para este mod.
+
+### Licença
+
+[MIT](LICENSE): pode usar, modificar e compartilhar à vontade, desde que mantenha o crédito ao NegativoPai.
